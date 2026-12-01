@@ -1,6 +1,6 @@
 # Projeto Institucional para o Desenvolvimento
 
-**Versão atual:** `v1.2.0` \| **Licença:** `CC BY-SA 4.0` \| **Status:** Aberto para revisão acadêmica e colaboração cívica
+**Versão atual:** `v2.0.0` \| **Licença:** `CC BY-SA 4.0` \| **Status:** Aberto para revisão acadêmica e colaboração cívica
 
 Este repositório hospeda o texto-base, as fontes de dados e o histórico de revisões da **2026 — Projeto Institucional para o Desenvolvimento**.
 
@@ -18,25 +18,32 @@ A estagnação econômica recorrente do Brasil ("voos de galinha") e a baixa qua
 4. A assimetria de freios, os gastos extrateto e a ausência de métricas públicas de desempenho no Sistema de Justiça.
 
 ---
+# Projeto Institucional para o Desenvolvimento (`v2.0.0`)
 
-## Os Três Eixos da Proposta
+Documento técnico aberto, cívico e suprapartidário para a modernização institucional do Estado brasileiro. Concebido sob licença livre (`CC BY-SA 4.0`), o projeto articula regras constitucionais e fiscais baseadas em evidências internacionais para alinhar os incentivos da classe política, do Sistema de Justiça e da Administração Pública ao desenvolvimento socioeconômico de longo prazo.
 
-### 1. Eficiência Estatal, Orçamento Técnico e Blindagem de Estatais
+## Arquitetura da Reforma (4 Eixos Integrados)
 
-- **Extinção das Emendas Impositivas:** Centralização dos investimentos de capital (*CapEx*) no Plano Plurianual (PPA) técnico e auditável, com repasse direto a municípios por mérito técnico de projetos.
-- **Profissionalização Legislativa:** Redução de cadeiras e de cargos comissionados livres, fortalecendo um corpo enxuto de consultores legislativos concursados.
-- **Conselhos Meritocráticos em Estatais e Autarquias:** Composição tripartite blindada (**50%** servidores de carreira por mérito/tempo de serviço, **30%** membros independentes externos e **20%** indicados pelo Executivo), cabendo ao próprio Conselho eleger o diretor-presidente para cumprir um Contrato de Gestão com metas públicas.
+1. **Planejamento Vinculante e Rastreabilidade Fiscal Total**
+   * Extinção das emendas parlamentares impositivas e instituição do **Pacto Plurianual de Metas Essenciais** (formulado pelo Legislativo com especialistas e executado pelo Executivo sob sanção).
+   * **Sistema Nacional Único de Rastreabilidade Fiscal (SNURF):** ID único para 100% do dinheiro público, trava bancária (*"sem registro, sem pagamento"*), responsabilização nominal tripla, teto de reajuste contratual e indicadores automáticos de correlação entre gasto e entrega.
+   * Blindagem meritocrática de estatais e autarquias por conselhos técnicos de carreira.
 
-### 2. Sistema Eleitoral e Poder Executivo
+2. **Qualificação Política, Enxugamento Estatal e Visão de Longo Prazo**
+   * **Exame Nacional de Habilitação em Administração Pública (ENHAP):** Prova objetiva estilo OAB (nota de corte de **75%**) como requisito de elegibilidade e nomeação para ministérios/secretarias, sem exigência de diploma e com isenção social garantida.
+   * **Voto Distrital por Aprovação Limitado** (até 3 escolhas) e fim da reeleição executiva (mandato único de 5 anos).
+   * **Enxugamento Estrutural:** Redução da Câmara para **320 deputados** e do Senado para **54 senadores**, teto constitucional de **5% para cargos comissionados**, subsídio único real e teto de 0,5% da RCL para o Legislativo.
+   * **Transparência e Futuro:** Proibição absoluta de voto secreto ou simbólico no Parlamento e criação da **Comissão Permanente do Futuro** com Relatório de Impacto Intergeracional obrigatório.
 
-- **Voto Distrital por Aprovação Limitado:** Divisão do território em distritos equivalentes (\~200 mil eleitores para a Câmara Federal), onde o eleitor marca na urna **até 3 candidatos que aprova**. Elimina o voto de legenda, o efeito "puxador de votos" e o *efeito spoiler*, premiando candidaturas de amplo consenso em vez de extremos de alta rejeição.
-- **Executivo de Longo Prazo:** Aplicação do Voto por Aprovação (até 3 escolhas) no 1º turno para Presidente, Governador e Prefeito; fim da reeleição com mandato único de 5 anos; Lei de Metas vinculante e certificação técnica prévia em gestão pública e orçamento.
+3. **Integridade Orçamentária e Controle Externo do Sistema de Justiça**
+   * Mandatos fixos de 10 a 12 anos para tribunais superiores e restrição de decisões monocráticas.
+   * **Fim dos Penduricalhos:** Reserva absoluta de lei federal para verbas remuneratórias/indenizatórias, teto constitucional pelo centavo líquido com trava bancária automática no SNURF e publicação mensal obrigatória dos contracheques.
+   * **Controle Externo Real:** Maioria externa técnica (60%) no CNJ e CNMP, demissão funcional no lugar da aposentadoria compulsória, painel público de produtividade judicial e **Tribunais de Contas (TCU/TCEs) 100% concursados**.
 
-### 3. Integridade, Controle e Desempenho no Sistema de Justiça
-
-- **Cortes Superiores:** Mandatos fixos não renováveis de 10 a 12 anos no STF e no STJ, quarentena política de 5 anos e limitação de decisões monocráticas que suspendam leis ou obras estratégicas.
-- **Teto Constitucional Efetivo:** Extinção de verbas indenizatórias extrateto ("penduricalhos") e transparência ativa do rendimento líquido total nos Três Poderes.
-- **Controle Externo, Métricas e Punição:** Maioria externa no CNJ e CNMP; painel público de produtividade e qualidade técnica (tempo de tramitação, taxa de reforma de decisões, conciliação e custo por processo) vinculando promoções na carreira; substituição da aposentadoria compulsória pela **demissão a bem do serviço público** em casos de falta grave.
+4. **Base Cívica, Educação Básica e Soberania Popular**
+   * **Orçamento Blindado na Educação Básica:** Proibição de contingenciamento/DRU e transparência financeira por unidade escolar no SNURF.
+   * **Cidadania e Pensamento Crítico na BNCC:** Disciplina obrigatória nos anos finais do Fundamental e no Ensino Médio sobre funcionamento do Estado, orçamento público, auditoria cidadã e lógica.
+   * **Proteção Democrática:** Fim da propaganda estatal de imagem, proibição de concessões de rádio/TV para políticos, **Iniciativa Popular Digital** com pauta obrigatória em 60 dias e **referendo obrigatório** para privilégios políticos.
 
 ---
 
